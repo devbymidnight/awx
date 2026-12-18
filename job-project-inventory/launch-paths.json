@@ -1,0 +1,67 @@
+{
+  "jobs": [
+    {
+      "case": "workflow node branch",
+      "job": 103,
+      "status": "successful",
+      "ref": "green",
+      "revision": "02cdb017e6016d070dd0ce1266a28eaa5779ccda",
+      "started": "2026-12-18T09:46:29.339541Z",
+      "finished": "2026-12-18T09:46:35.139884Z",
+      "receipts": {
+        "blue": null,
+        "green": {
+          "server": "mock-green",
+          "run": "103",
+          "inventory_hostname": "mock-green"
+        }
+      },
+      "explanation": ""
+    },
+    {
+      "case": "execute-only operator using the launch branch",
+      "job": 105,
+      "status": "successful",
+      "ref": "green",
+      "revision": "02cdb017e6016d070dd0ce1266a28eaa5779ccda",
+      "started": "2026-12-18T09:46:39.529957Z",
+      "finished": "2026-12-18T09:46:47.331418Z",
+      "receipts": {
+        "blue": null,
+        "green": {
+          "server": "mock-green",
+          "run": "105",
+          "inventory_hostname": "mock-green"
+        }
+      },
+      "explanation": ""
+    },
+    {
+      "case": "one-time schedule with saved branch",
+      "job": 109,
+      "status": "successful",
+      "ref": "green-release",
+      "revision": "02cdb017e6016d070dd0ce1266a28eaa5779ccda",
+      "started": "2026-12-18T09:47:16.622643Z",
+      "finished": "2026-12-18T09:47:22.960243Z",
+      "receipts": {
+        "blue": null,
+        "green": {
+          "server": "mock-green",
+          "run": "109",
+          "inventory_hostname": "mock-green"
+        }
+      },
+      "explanation": ""
+    }
+  ],
+  "schedule": {
+    "id": 5,
+    "next_run": "2026-12-18T09:47:12Z",
+    "scm_branch": "green-release"
+  },
+  "workflow_job": 102,
+  "ordinary_job": 107,
+  "cross_project_and_mixed_source": "rejected",
+  "complete": true
+}

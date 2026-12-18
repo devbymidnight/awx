@@ -1,0 +1,8 @@
+{
+  "inventory_copy": 10,
+  "original": 113,
+  "failed_hosts_relaunch": 115,
+  "limit": "mock-green",
+  "receipts": 0,
+  "complete": true
+}

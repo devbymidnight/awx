@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "case": "browser Source control branch prompt",
+      "job": 117,
+      "status": "successful",
+      "ref": "green",
+      "revision": "02cdb017e6016d070dd0ce1266a28eaa5779ccda",
+      "started": "2026-12-18T09:59:58.263559Z",
+      "finished": "2026-12-18T10:00:08.230433Z",
+      "receipts": {
+        "blue": null,
+        "green": {
+          "server": "mock-green",
+          "run": "117",
+          "inventory_hostname": "mock-green"
+        }
+      },
+      "explanation": ""
+    }
+  ],
+  "template": 24,
+  "complete": true
+}

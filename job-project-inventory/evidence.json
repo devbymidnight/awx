@@ -1,0 +1,169 @@
+{
+  "project": 23,
+  "refs": {
+    "blue": "d05bf2a6c653b5438f357e6a4a7163822867b173",
+    "green": "02cdb017e6016d070dd0ce1266a28eaa5779ccda",
+    "bad-inventory": "653cf34f18644c586c0facc0d2e63a01805ef9bb",
+    "missing-file": "79fff57e59ae3528f5dcc7e4712289595b4e2686",
+    "green-release": "02cdb017e6016d070dd0ce1266a28eaa5779ccda"
+  },
+  "jobs": [
+    {
+      "case": "simultaneous blue",
+      "job": 85,
+      "status": "successful",
+      "ref": "",
+      "revision": "d05bf2a6c653b5438f357e6a4a7163822867b173",
+      "started": "2026-12-18T09:45:30.297318Z",
+      "finished": "2026-12-18T09:45:38.507259Z",
+      "receipts": {
+        "blue": {
+          "server": "mock-blue",
+          "run": "85",
+          "inventory_hostname": "mock-blue"
+        },
+        "green": null
+      },
+      "explanation": ""
+    },
+    {
+      "case": "simultaneous green",
+      "job": 86,
+      "status": "successful",
+      "ref": "green",
+      "revision": "02cdb017e6016d070dd0ce1266a28eaa5779ccda",
+      "started": "2026-12-18T09:45:33.297921Z",
+      "finished": "2026-12-18T09:45:41.077510Z",
+      "receipts": {
+        "blue": null,
+        "green": {
+          "server": "mock-green",
+          "run": "86",
+          "inventory_hostname": "mock-green"
+        }
+      },
+      "explanation": ""
+    },
+    {
+      "case": "empty prompt uses project default",
+      "job": 89,
+      "status": "successful",
+      "ref": "",
+      "revision": "d05bf2a6c653b5438f357e6a4a7163822867b173",
+      "started": "2026-12-18T09:45:43.136145Z",
+      "finished": "2026-12-18T09:45:46.969766Z",
+      "receipts": {
+        "blue": {
+          "server": "mock-blue",
+          "run": "89",
+          "inventory_hostname": "mock-blue"
+        },
+        "green": null
+      },
+      "explanation": ""
+    },
+    {
+      "case": "tag with INI inventory",
+      "job": 90,
+      "status": "successful",
+      "ref": "green-release",
+      "revision": "02cdb017e6016d070dd0ce1266a28eaa5779ccda",
+      "started": "2026-12-18T09:45:49.382350Z",
+      "finished": "2026-12-18T09:45:55.743708Z",
+      "receipts": {
+        "blue": null,
+        "green": {
+          "server": "mock-green",
+          "run": "90",
+          "inventory_hostname": "mock-green"
+        }
+      },
+      "explanation": ""
+    },
+    {
+      "case": "commit with INI inventory",
+      "job": 92,
+      "status": "successful",
+      "ref": "02cdb017e6016d070dd0ce1266a28eaa5779ccda",
+      "revision": "02cdb017e6016d070dd0ce1266a28eaa5779ccda",
+      "started": "2026-12-18T09:45:58.115258Z",
+      "finished": "2026-12-18T09:46:04.458544Z",
+      "receipts": {
+        "blue": null,
+        "green": {
+          "server": "mock-green",
+          "run": "92",
+          "inventory_hostname": "mock-green"
+        }
+      },
+      "explanation": ""
+    },
+    {
+      "case": "relaunch green",
+      "job": 94,
+      "status": "successful",
+      "ref": "green",
+      "revision": "02cdb017e6016d070dd0ce1266a28eaa5779ccda",
+      "started": "2026-12-18T09:46:06.844009Z",
+      "finished": "2026-12-18T09:46:12.138378Z",
+      "receipts": {
+        "blue": null,
+        "green": {
+          "server": "mock-green",
+          "run": "94",
+          "inventory_hostname": "mock-green"
+        }
+      },
+      "explanation": ""
+    },
+    {
+      "case": "no-such-ref",
+      "job": 96,
+      "status": "error",
+      "ref": "no-such-ref",
+      "revision": "",
+      "started": "2026-12-18T09:46:13.969149Z",
+      "finished": "2026-12-18T09:46:15.612360Z",
+      "receipts": {
+        "blue": null,
+        "green": null
+      },
+      "explanation": "Previous Task Failed: {\"job_type\": \"project_update\", \"job_name\": \"Single branch 1797587125\", \"job_id\": \"97\"}"
+    },
+    {
+      "case": "bad-inventory",
+      "job": 98,
+      "status": "failed",
+      "ref": "bad-inventory",
+      "revision": "653cf34f18644c586c0facc0d2e63a01805ef9bb",
+      "started": "2026-12-18T09:46:17.225549Z",
+      "finished": "2026-12-18T09:46:21.719194Z",
+      "receipts": {
+        "blue": null,
+        "green": null
+      },
+      "explanation": ""
+    },
+    {
+      "case": "missing-file",
+      "job": 100,
+      "status": "error",
+      "ref": "missing-file",
+      "revision": "79fff57e59ae3528f5dcc7e4712289595b4e2686",
+      "started": "2026-12-18T09:46:23.169414Z",
+      "finished": "2026-12-18T09:46:25.129553Z",
+      "receipts": {
+        "blue": null,
+        "green": null
+      },
+      "explanation": ""
+    }
+  ],
+  "inventory": 7,
+  "template": 24,
+  "ini_template": 25,
+  "ini_inventory": 8,
+  "overlap": true,
+  "shared_hosts_and_inventory_updates": 0,
+  "complete": true
+}

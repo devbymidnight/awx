@@ -1,0 +1,26 @@
+[
+  {
+    "branch": "blue",
+    "revision": "d05bf2a6c653b5438f357e6a4a7163822867b173",
+    "receipts": {
+      "mock-blue": {
+        "server": "mock-blue",
+        "run": "local-blue-1797587666160460183",
+        "inventory_hostname": "mock-blue"
+      },
+      "mock-green": null
+    }
+  },
+  {
+    "branch": "green",
+    "revision": "02cdb017e6016d070dd0ce1266a28eaa5779ccda",
+    "receipts": {
+      "mock-blue": null,
+      "mock-green": {
+        "server": "mock-green",
+        "run": "local-green-1797587667925939599",
+        "inventory_hostname": "mock-green"
+      }
+    }
+  }
+]
